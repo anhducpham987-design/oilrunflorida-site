@@ -123,6 +123,11 @@ main p a:not(.btn){padding-block:6px}
 .kicker{text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:.85rem;color:var(--orange-dk);margin-bottom:.4em}
 .section-dark .kicker{color:var(--orange)}
 .note{margin-top:24px}
+.prices{list-style:none;margin:.15em 0 0;padding:0}
+.page-copy .prices{margin:.15em 0 0}
+.prices li,.page-copy .prices li{margin:0;line-height:1.45}
+.prices a{padding-block:6px;margin-block:-6px}
+.price-note{margin:.2em 0 0}
 
 /* Services */
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
