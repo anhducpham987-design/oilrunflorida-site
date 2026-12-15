@@ -123,21 +123,17 @@ main p a:not(.btn){padding-block:6px}
 .kicker{text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:.85rem;color:var(--orange-dk);margin-bottom:.4em}
 .section-dark .kicker{color:var(--orange)}
 .note{margin-top:24px}
-.price-band{padding:16px 0 8px}
-.price-band h2{font-size:1.2rem;margin:0 0 .1em}
-.price-hook{margin:0 0 10px;font-weight:700;font-size:1rem;line-height:1.35}
-.price-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (min-width:900px){.price-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.price-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:var(--radius);padding:12px 10px 10px}
-.price-from{margin:0;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-dk)}
-.price-amt{margin:0;font-size:clamp(2rem,8.2vw,2.35rem);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--ink)}
-.price-card h3{font-size:.98rem;margin:.15em 0 0;line-height:1.2}
-.price-card h3 a{display:flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
-.price-card h3 a:hover{text-decoration:underline}
-.price-fine{margin:.15em 0 8px;font-size:.78rem;line-height:1.25;color:var(--muted)}
-.price-card .btn{margin-top:auto;min-height:44px;padding:.45em .6em;font-size:.92rem}
-.price-note{margin:.65em 0 0;font-size:.85rem;color:var(--muted)}
-.price-band p.price-note a:not(.btn){display:inline-block;padding-block:13px;margin-block:-13px}
+.price{font-weight:800;color:var(--orange-dk)}
+.price-fine{font-weight:400;color:var(--muted)}
+.card p.price{color:var(--orange-dk);margin-top:.5em;line-height:1.3}
+.card .price-fine,.intro-price .price-fine{display:block;margin-top:.15em;font-size:.82rem;line-height:1.3}
+.card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:12px}
+.card-actions .btn{min-height:44px}
+.card-actions a:not(.btn){display:inline-flex;align-items:center;min-height:44px;padding:6px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.card-actions a:not(.btn):hover{color:#111;text-decoration-color:#111}
+.page-copy .intro-price{margin:0 0 .4em;line-height:1.35}
+.page-copy .price-book{margin:0 0 .2em}
+.page-copy .price-book + h2{margin-top:.85em}
 
 /* Services */
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
