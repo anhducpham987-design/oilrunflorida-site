@@ -210,6 +210,12 @@ main .crumbs li a{display:inline-block;padding:4px 0}
 .review-inline blockquote{margin:0 0 8px}
 .review-inline blockquote p{margin:0}
 .review-inline figcaption{display:flex;flex-direction:column;gap:2px}
+.price-table{width:100%;border-collapse:collapse;margin:0 0 .8em}
+.price-table th,.price-table td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table th{font-size:.85rem;color:var(--muted);font-weight:700}
+.price-table td:last-child{font-weight:800;color:var(--orange-dk)}
+.svc-copy .page-copy h3{margin:.75em 0 .2em;font-size:1.05rem}
+.price-table a{font-weight:700}
 .center-text{text-align:center}
 /* Quote form */
 .quote{display:grid;gap:32px}
